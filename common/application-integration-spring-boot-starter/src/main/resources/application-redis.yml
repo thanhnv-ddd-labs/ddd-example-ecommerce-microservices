@@ -1,13 +1,14 @@
 ecommerce:
   broker:
-    host: localhost
+    host: redis
     port: 6379
     password:
     timeout: 1s
 
 spring:
-  redis:
-    host: ${ecommerce.broker.host}
-    port: ${ecommerce.broker.port}
-    password: ${ecommerce.broker.password}
-    timeout: ${ecommerce.broker.timeout}
+  data:
+    redis:
+      host: ${ecommerce.broker.host}
+      port: ${ecommerce.broker.port}
+      password: ${ecommerce.broker.password}
+      timeout: ${ecommerce.broker.timeout}

@@ -1,4 +1,4 @@
-FROM openjdk:11-jre-slim
+FROM eclipse-temurin:17-jre
 RUN adduser --system --group spring
 USER spring:spring
 ARG JAR_FILE=build/libs/*.jar

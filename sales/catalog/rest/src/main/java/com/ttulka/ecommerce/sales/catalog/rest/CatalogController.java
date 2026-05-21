@@ -48,7 +48,7 @@ class CatalogController {
     }
 
     @GetMapping("/products/{categoryUri}")
-    public Object[] productsFromCategory(@PathVariable @NonNull String categoryUri) {
+    public Object[] productsFromCategory(@PathVariable("categoryUri") @NonNull String categoryUri) {
         return fromCategory.byUri(new Uri(categoryUri))
                 .range(MAX_RESULTS).stream()
                 .map(this::toData)

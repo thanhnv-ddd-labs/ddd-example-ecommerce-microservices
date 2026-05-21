@@ -1,6 +1,6 @@
 ecommerce:
   database:
-    host: localhost
+    host: postgres
     port: 5432
     dbname: postgres
     url: jdbc:postgresql://${ecommerce.database.host}:${ecommerce.database.port}/${ecommerce.database.dbname}
